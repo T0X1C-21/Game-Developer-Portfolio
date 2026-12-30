@@ -1,0 +1,178 @@
+@font-face {
+  font-family: "Lexend";
+  src: url("../assets/fonts/Lexend-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Lexend";
+  src: url("../assets/fonts/Lexend-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: dark;
+  --ink: #ecece7;
+  --quiet: #a2a29b;
+  --line: #31312e;
+  --blank: #20201e;
+  --page: #131312;
+  --band: #222220;
+  --gutter: max(1.5rem, (100% - 1080px) / 2);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: 400 1rem/1.65 "Lexend", "Segoe UI", sans-serif;
+}
+h1, h2, h3, p, dl, dd, ul, figure { margin: 0; }
+h1, h2, h3 { font-weight: 500; line-height: 1.25; text-wrap: balance; }
+h1 { font-size: 2.25rem; letter-spacing: -0.02em; }
+h2 { font-size: 1.625rem; letter-spacing: -0.01em; }
+h3 { font-size: 1.1875rem; }
+p { max-width: 62ch; text-wrap: pretty; }
+p + p { margin-top: 0.9rem; }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+a:hover { text-decoration-thickness: 2px; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+video, img { display: block; max-width: 100%; }
+
+.top, .end, main > * { padding-inline: var(--gutter); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 1rem; top: 1rem; background: var(--page); padding: 0.5rem; z-index: 2; }
+
+.top {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding-block: 1.25rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  background: var(--page);
+  border-bottom: 1px solid var(--line);
+}
+.top a { text-decoration: none; }
+.top a:hover, .top a[aria-current] { text-decoration: underline; }
+.top nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+
+section { padding-block: 4rem; border-top: 1px solid var(--line); scroll-margin-top: 4rem; }
+section > h2 { margin-bottom: 2.25rem; }
+
+.intro { padding-block: 3.5rem 4rem; border: 0; }
+
+/* The three main sections: a large title each, with My projects on its own band */
+#about, #projects, #showcase { padding-block: 5.5rem; }
+#about > h2, #projects > h2, #showcase > h2 { font-size: 2.75rem; letter-spacing: -0.025em; margin: 0; }
+.under { margin: 0.6rem 0 3rem; font-size: 1.125rem; color: var(--quiet); }
+#projects { background: var(--band); border-color: var(--band); --line: #3d3d39; --blank: #30302d; --quiet: #adada6; }
+#showcase { border: 0; }
+.intro .role { font-size: 1.1875rem; color: var(--quiet); margin: 0.5rem 0 1.5rem; }
+.links { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; margin-top: 1.5rem; padding: 0; list-style: none; }
+
+.rows > div {
+  display: grid;
+  grid-template-columns: 11rem 1fr;
+  gap: 0.35rem 2rem;
+  padding: 1.1rem 0;
+  border-top: 1px solid var(--line);
+}
+.rows > div:last-child { padding-bottom: 0; }
+.rows dt { color: var(--quiet); }
+.rows dd { max-width: 62ch; }
+.rows dd + dd { grid-column: 2; }
+.rows .sub { color: var(--quiet); }
+
+.project {
+  display: grid;
+  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+  gap: 1.5rem 4rem;
+  align-items: start;
+}
+.project + .project { margin-top: 4rem; }
+.project h3 { font-size: 1.375rem; }
+.fact { color: var(--quiet); margin: 0.25rem 0 0.9rem; }
+
+.clip { position: relative; aspect-ratio: 16 / 9; background: var(--blank); }
+.clip video { width: 100%; height: 100%; object-fit: cover; }
+.clip button {
+  position: absolute;
+  right: 0.6rem;
+  bottom: 0.6rem;
+  min-height: 2rem;
+  padding: 0.2rem 0.7rem;
+  border: 0;
+  background: var(--page);
+  color: var(--ink);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.empty { display: grid; place-content: center; padding: 1rem; text-align: center; color: var(--quiet); }
+figcaption { margin-top: 0.6rem; color: var(--quiet); font-size: 0.9375rem; }
+
+.entry + .entry { margin-top: 4.5rem; padding-top: 4.5rem; border-top: 1px solid var(--line); }
+.entry h3 { font-size: 1.625rem; margin-bottom: 0.5rem; }
+.entry .strip { margin-top: 1.75rem; }
+
+.slots {
+  display: flex;
+  gap: 1rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+}
+.slots::-webkit-scrollbar { display: none; }
+.slots figure { flex: 0 0 100%; min-width: 0; scroll-snap-align: start; }
+.entry .slots figure { flex-basis: calc(50% - 0.5rem); }
+
+/* Arrows sit on either side of the clips, level with the picture */
+.strip { display: grid; grid-template-columns: 2.5rem minmax(0, 1fr) 2.5rem; }
+.strip .slots { grid-column: 2; grid-row: 1; }
+.strip > button {
+  grid-row: 1;
+  margin: 0 0 2.15rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink);
+  cursor: pointer;
+}
+.strip.plain > button { margin-bottom: 0; }
+.strip > button[data-step="-1"] { grid-column: 1; }
+.strip > button[data-step="1"] { grid-column: 3; }
+.strip > button:disabled { opacity: 0.25; cursor: default; }
+.strip svg { display: block; width: 1.75rem; margin: auto; fill: none; stroke: currentColor; stroke-width: 1.75; }
+@media (min-width: 1200px) {
+  .strip { margin-inline: -2.75rem; grid-template-columns: 2.75rem minmax(0, 1fr) 2.75rem; }
+}
+
+.entry .rows, .lead + .rows { margin-top: 1.75rem; }
+.lead { margin-top: 2.25rem; }
+.built > div + div { margin-top: 1.75rem; }
+.built h3 { margin-bottom: 0.4rem; }
+.more { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.75rem 2rem; }
+.end { padding-block: 2rem 3rem; border-top: 1px solid var(--line); }
+.end .links { margin: 0; }
+
+@media (max-width: 720px) {
+  :root { --gutter: 1.25rem; }
+  .top { position: static; }
+  h1 { font-size: 1.875rem; }
+  .intro { padding-block: 2rem 3rem; }
+  section { padding-block: 3rem; scroll-margin-top: 0; }
+  #about, #projects, #showcase { padding-block: 3.75rem; }
+  #about > h2, #projects > h2, #showcase > h2 { font-size: 2.125rem; }
+  .under { margin-bottom: 2.25rem; }
+  .entry .slots figure { flex-basis: 100%; }
+  .strip { margin-inline: -1rem; grid-template-columns: 1.75rem minmax(0, 1fr) 1.75rem; }
+  .strip svg { width: 1.5rem; }
+  .project,   .rows > div { grid-template-columns: minmax(0, 1fr); }
+  .rows dd + dd { grid-column: 1; }
+}

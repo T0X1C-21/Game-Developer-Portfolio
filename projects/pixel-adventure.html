@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#131312">
+  <title>Pixel Adventure by K. Deepak Reddy</title>
+  <meta name="description" content="A finished three-level platformer about tight movement. You slide down walls, ride moving platforms and time your jumps past saws, spikes and fans.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="top">
+    <a href="../index.html">K. Deepak Reddy</a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About me</a>
+      <a href="../index.html#projects">My projects</a>
+      <a href="../index.html#showcase">Work showcase</a>
+      <a href="../assets/Deepak-Reddy-Resume.pdf">Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <h1>Pixel Adventure</h1>
+      <p class="role">2D platformer. Solo, 2025.</p>
+      <p>A finished three-level platformer about tight movement. You slide down walls, ride moving platforms and time your jumps past saws, spikes and fans.</p>
+      <ul class="links"><li><a href="https://t0cks1ck.itch.io/pixel-platformer">Play on itch.io</a></li><li><a href="https://github.com/T0X1C-21/PixelAdventure">Source on GitHub</a></li></ul>
+      <div class="lead"><div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Pixel Adventure clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Pixel Adventure clips"><figure><div class="clip"><video src="../assets/clips/pixel-level-1.mp4" poster="../assets/clips/pixel-level-1.jpg" aria-label="Pixel Adventure, Level one: a moving platform" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level one: a moving platform</figcaption></figure><figure><div class="clip"><video src="../assets/clips/pixel-level-2.mp4" poster="../assets/clips/pixel-level-2.jpg" aria-label="Pixel Adventure, Level two: fans and a jump boost" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level two: fans and a jump boost</figcaption></figure><figure><div class="clip"><video src="../assets/clips/pixel-level-3.mp4" poster="../assets/clips/pixel-level-3.jpg" aria-label="Pixel Adventure, Level three: saws and wall jumps" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level three: saws and wall jumps</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Pixel Adventure clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div></div>
+    <dl class="rows">
+      <div><dt>Status</dt><dd>Finished</dd></div>
+      <div><dt>My role</dt><dd>Solo developer. The art is from itch.io.</dd></div>
+      <div><dt>Time</dt><dd>About three and a half weeks, October to November 2025</dd></div>
+      <div><dt>Made with</dt><dd>Unity, C#, Cinemachine and UI Toolkit</dd></div>
+      <div><dt>AI use</dt><dd>None</dd></div>
+    </dl>
+    </div>
+    <section aria-labelledby="built">
+      <h2 id="built">What I built</h2>
+      <div class="built">
+        <div><h3>Player movement</h3><p>Coyote time, jump buffering and variable jump height make the controls forgiving. Gravity gets heavier on the way down, and the player can slide down walls and jump off them.</p></div>
+        <div><h3>Hazards and platforms</h3><p>Saws, spikes, fans that switch on and off, moving platforms, falling platforms and single-use jump boosts.</p></div>
+        <div><h3>Feedback</h3><p>Particles for running and landing, trails, sound effects, and a camera that shows the whole level before it zooms in on the player.</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="hard">
+      <h2 id="hard">Hardest problem: making movement feel right</h2>
+      <p>Normal movement sets the player's horizontal speed on every physics step, which cancelled the push from a wall jump. I added a short wall-jump state that pauses normal movement until the push has played out. Moving platforms also pass their speed on to the player.</p>
+    </section>
+    <section class="more" aria-label="More projects">
+      <a href="../index.html#projects">All projects</a>
+      <a href="faceit.html">Next: FACEit</a>
+    </section>
+  </main>
+  <footer class="end">
+    <ul class="links">
+      <li><a href="mailto:toxicgaming2110@gmail.com">toxicgaming2110@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/deepak-reddy-6277b935a/">LinkedIn</a></li>
+      <li><a href="https://github.com/T0X1C-21">GitHub</a></li>
+      <li><a href="https://t0cks1ck.itch.io">itch.io</a></li>
+    </ul>
+  </footer>
+</div>
+</body>
+</html>

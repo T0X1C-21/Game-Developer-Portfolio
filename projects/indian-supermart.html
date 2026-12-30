@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#131312">
+  <title>Indian SuperMart by K. Deepak Reddy</title>
+  <meta name="description" content="A prototype inspired by Supermarket Simulator. You stock shelves, set prices and work a checkout where you scan items and count out change. I also made the 3D assets.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="top">
+    <a href="../index.html">K. Deepak Reddy</a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About me</a>
+      <a href="../index.html#projects">My projects</a>
+      <a href="../index.html#showcase">Work showcase</a>
+      <a href="../assets/Deepak-Reddy-Resume.pdf">Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <h1>Indian SuperMart</h1>
+      <p class="role">3D retail sim prototype. Solo, 2026.</p>
+      <p>A prototype inspired by Supermarket Simulator. You stock shelves, set prices and work a checkout where you scan items and count out change. I also made the 3D assets.</p>
+      <ul class="links"><li><a href="https://github.com/T0X1C-21/IndianSuperMart">Source on GitHub</a></li></ul>
+      <div class="lead"><div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Indian SuperMart clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Indian SuperMart clips"><figure><div class="clip"><video src="../assets/clips/supermart-stocking.mp4" poster="../assets/clips/supermart-stocking.jpg" aria-label="Indian SuperMart, Stocking shelves" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Stocking shelves</figcaption></figure><figure><div class="clip"><video src="../assets/clips/supermart-scanning.mp4" poster="../assets/clips/supermart-scanning.jpg" aria-label="Indian SuperMart, Scanning items" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Scanning items</figcaption></figure><figure><div class="clip"><video src="../assets/clips/supermart-change.mp4" poster="../assets/clips/supermart-change.jpg" aria-label="Indian SuperMart, Counting change" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Counting change</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Indian SuperMart clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div></div>
+    <dl class="rows">
+      <div><dt>Status</dt><dd>Prototype, no longer in development</dd></div>
+      <div><dt>My role</dt><dd>Solo developer, including the 3D models and textures</dd></div>
+      <div><dt>Time</dt><dd>About a week of work, spread over a month in spring 2026</dd></div>
+      <div><dt>Made with</dt><dd>Unity, C#, Blender and Substance 3D Painter</dd></div>
+      <div><dt>AI use</dt><dd>None</dd></div>
+    </dl>
+    </div>
+    <section aria-labelledby="built">
+      <h2 id="built">What I built</h2>
+      <div class="built">
+        <div><h3>Player interaction</h3><p>One raycast-based system handles picking things up, stocking shelves, using the billing desk and pressing buttons in the world. New objects join in by implementing a shared interface.</p></div>
+        <div><h3>Billing counter</h3><p>The desk moves from scanning to payment as a small state machine, and events keep the register and its screen up to date.</p></div>
+        <div><h3>3D assets</h3><p>I learned to model in Blender and texture in Substance 3D Painter so I could understand how an object gets into a game, and work better with artists.</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="hard">
+      <h2 id="hard">Hardest problem: giving change</h2>
+      <p>The player has to add and take back notes and coins freely while the stacks and the total stay correct. Matching money stacks in the same slot, a new note or coin type takes a free slot, and clicking a stack sends the top piece back to the register. Every change updates the total on screen.</p>
+    </section>
+    <section class="more" aria-label="More projects">
+      <a href="../index.html#projects">All projects</a>
+      <a href="pixel-adventure.html">Next: Pixel Adventure</a>
+    </section>
+  </main>
+  <footer class="end">
+    <ul class="links">
+      <li><a href="mailto:toxicgaming2110@gmail.com">toxicgaming2110@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/deepak-reddy-6277b935a/">LinkedIn</a></li>
+      <li><a href="https://github.com/T0X1C-21">GitHub</a></li>
+      <li><a href="https://t0cks1ck.itch.io">itch.io</a></li>
+    </ul>
+  </footer>
+</div>
+</body>
+</html>

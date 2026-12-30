@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#131312">
+  <title>FACEit by K. Deepak Reddy</title>
+  <meta name="description" content="A jam game where every enemy is a mask shaped by an emotion. You can attack, defend, observe or talk, and each mask has to be handled differently.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../css/site.css">
+  <script defer src="../js/site.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="top">
+    <a href="../index.html">K. Deepak Reddy</a>
+    <nav aria-label="Main">
+      <a href="../index.html#about">About me</a>
+      <a href="../index.html#projects">My projects</a>
+      <a href="../index.html#showcase">Work showcase</a>
+      <a href="../assets/Deepak-Reddy-Resume.pdf">Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+    <div class="intro">
+      <h1>FACEit</h1>
+      <p class="role">Turn-based combat. Solo, Global Game Jam 2026.</p>
+      <p>A jam game where every enemy is a mask shaped by an emotion. You can attack, defend, observe or talk, and each mask has to be handled differently.</p>
+      <ul class="links"><li><a href="https://t0cks1ck.itch.io/faceit">Play on itch.io</a></li><li><a href="https://github.com/T0X1C-21/FACEit">Source on GitHub</a></li></ul>
+      <div class="lead"><div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous FACEit clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="FACEit clips"><figure><div class="clip"><video src="../assets/clips/faceit-anger.mp4" poster="../assets/clips/faceit-anger.jpg" aria-label="FACEit, Level one: defending to calm Anger" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level one: defending to calm Anger</figcaption></figure><figure><div class="clip"><video src="../assets/clips/faceit-fear.mp4" poster="../assets/clips/faceit-fear.jpg" aria-label="FACEit, Level two: observing Fear" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level two: observing Fear</figcaption></figure><figure><div class="clip"><video src="../assets/clips/faceit-sadness.mp4" poster="../assets/clips/faceit-sadness.jpg" aria-label="FACEit, Level three: talking to Sadness" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level three: talking to Sadness</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next FACEit clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div></div>
+    <dl class="rows">
+      <div><dt>Status</dt><dd>Finished</dd></div>
+      <div><dt>My role</dt><dd>Solo developer</dd></div>
+      <div><dt>Time</dt><dd>Two days, for Global Game Jam 2026</dd></div>
+      <div><dt>Made with</dt><dd>Unity, C#, DOTween and Cinemachine</dd></div>
+      <div><dt>AI use</dt><dd>The mask sprites and the music were generated with AI.</dd></div>
+    </dl>
+    </div>
+    <section aria-labelledby="built">
+      <h2 id="built">What I built</h2>
+      <div class="built">
+        <div><h3>Masks with their own rules</h3><p>All the masks share one base class for combat events, attacks and dialogue, then add their own behaviour. Anger hits harder as its rage meter fills. Fear can't be hit until you have observed it. Sadness stops attacking once you talk to it.</p></div>
+        <div><h3>Turn-based combat</h3><p>Four actions, weighted random damage and defence, and a colour-coded log that explains what happened each turn.</p></div>
+        <div><h3>Dialogue</h3><p>Lines are typed out with sound, chained together, and hold the buttons until they finish.</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="hard">
+      <h2 id="hard">Hardest problem: keeping turns in order</h2>
+      <p>Dialogue, attacks, health bars and button presses all take time, so they could easily overlap. I lock the buttons while a line is being typed, use coroutines to wait for each line to finish, and use combat events to tell the mask when to respond.</p>
+    </section>
+    <section class="more" aria-label="More projects">
+      <a href="../index.html#projects">All projects</a>
+      <a href="indian-supermart.html">Next: Indian SuperMart</a>
+    </section>
+  </main>
+  <footer class="end">
+    <ul class="links">
+      <li><a href="mailto:toxicgaming2110@gmail.com">toxicgaming2110@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/deepak-reddy-6277b935a/">LinkedIn</a></li>
+      <li><a href="https://github.com/T0X1C-21">GitHub</a></li>
+      <li><a href="https://t0cks1ck.itch.io">itch.io</a></li>
+    </ul>
+  </footer>
+</div>
+</body>
+</html>

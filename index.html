@@ -3,96 +3,188 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Game development portfolio of K. Deepak Reddy, a Unity game programmer in Hyderabad.">
-  <title>K. Deepak Reddy | Unity Game Programmer</title>
-  <link rel="stylesheet" href="site/portfolio.css">
-  <script defer src="site/gallery.js"></script>
-  <script defer src="site/sound.js"></script>
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#131312">
+  <title>K. Deepak Reddy, Unity game programmer</title>
+  <meta name="description" content="Portfolio of K. Deepak Reddy, a Unity game programmer in Hyderabad: finished games, prototypes and gameplay systems.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/site.css">
+  <script defer src="js/site.js"></script>
 </head>
-<body class="arcade">
-  <div class="arcade-scenery" aria-hidden="true">
-    <div class="jump-course"></div>
-    <div class="jump-course"></div>
-  </div>
-  <a class="skip" href="#main">Skip to portfolio</a>
-  <div class="page">
-    <header class="mast">
-      <a href="#about">K. Deepak Reddy</a>
-      <nav aria-label="Portfolio"><a href="#about">About</a><a href="#projects">Projects</a><button class="sound-toggle" type="button" aria-label="Mute sound effects" hidden>Mute</button></nav>
-    </header>
-    <main id="main">
-    <section id="about" class="profile" aria-labelledby="profile-name">
-      <div class="profile-intro">
-        <p class="meta">About me</p>
-        <h1 id="profile-name">K. Deepak Reddy<span aria-hidden="true">_</span></h1>
-        <p class="role">Unity Game Programmer</p>
-        <p class="bio">I am a Unity Game Developer with hands-on experience building polished gameplay systems using C# and the Unity engine. Skilled in implementing player mechanics, UI workflows, and scalable game architecture with a strong focus on performance and user experience. I am passionate about translating game design concepts into responsive, engaging gameplay and continuously improving through iterative development and problem-solving.</p>
-        <div class="profile-actions">
-          <a class="text-link" href="#projects">View my projects &darr;</a>
-          <a class="text-link" href="assets/Deepak-Reddy-Resume.pdf" download>Download r&eacute;sum&eacute; (PDF)</a>
-        </div>
-      </div>
-      <div class="profile-details">
-        <h2>Education</h2>
-        <p>B.Sc. in Computer Science and Game Development<br>Backstage Pass Institute of Gaming &middot; 2023&ndash;2027</p>
-        <h2>Tools I use</h2>
-        <p>My main tools are Unity and C#. I also have beginner experience with C++, Unreal Engine, OpenGL, Blender, Substance 3D Painter, Photoshop, and After Effects.</p>
-        <h2>Contact</h2>
-        <a href="mailto:toxicgaming2110@gmail.com">toxicgaming2110@gmail.com</a>
-        <a href="tel:+916302124347">+91 63021 24347</a>
-      </div>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+  <header class="top">
+    <a href="#main">K. Deepak Reddy</a>
+    <nav aria-label="Main">
+      <a href="#about">About me</a>
+      <a href="#projects">My projects</a>
+      <a href="#showcase">Work showcase</a>
+      <a href="assets/Deepak-Reddy-Resume.pdf">Resume</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="intro">
+      <h1>K. Deepak Reddy</h1>
+      <p class="role">Unity game programmer in Hyderabad, looking for an internship or full-time role.</p>
+      <p>I grew up playing games and kept wondering how all the logic behind such huge worlds could run on a single machine. That curiosity led me to game development.</p>
+      <ul class="links">
+        <li><a href="assets/Deepak-Reddy-Resume.pdf">Resume (PDF)</a></li>
+        <li><a href="mailto:toxicgaming2110@gmail.com">Email me</a></li>
+        <li><a href="https://www.linkedin.com/in/deepak-reddy-6277b935a/">LinkedIn</a></li>
+        <li><a href="https://github.com/T0X1C-21">GitHub</a></li>
+        <li><a href="https://t0cks1ck.itch.io">itch.io</a></li>
+      </ul>
     </section>
-    <section id="projects" class="game-library" aria-labelledby="project-title">
-      <h2 id="project-title">Projects</h2>
-      <article class="game" aria-labelledby="faceit">
-        <header class="game-header">
-          <h3 id="faceit">FACEit</h3>
-          <span class="meta">2026 &middot; Turn-based combat</span>
-        </header>
-        <div class="gameplay-strip" tabindex="0" role="group" aria-label="FACEit gameplay">
-          <video src="assets/FaceIt-1.webm" aria-label="FACEit gameplay, clip 1" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/FaceIt-2.webm" aria-label="FACEit gameplay, clip 2" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/FaceIt-3.webm" aria-label="FACEit gameplay, clip 3" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
+    <section class="about" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About me</h2>
+      <p class="under">My background, skills and the games I love.</p>
+    <dl class="rows">
+      <div><dt>Experience</dt><dd>Unity Game Developer at SR Edutech<br><span class="sub">April to June 2026</span></dd><dd>Helped turn a private school's textbook into a UI-based learning app with minigames.</dd></div>
+      <div><dt>Education</dt><dd>B.Sc. in Computer Science and Game Development<br><span class="sub">Backstage Pass Institute of Gaming, 2023 to 2027</span></dd></div>
+      <div><dt>Core skills</dt><dd>Unity Engine, C#, Git and GitHub</dd></div>
+      <div><dt>Code architecture</dt><dd>Event-driven code, ScriptableObjects, object pooling, interfaces and inheritance, state machines, coroutines, singletons</dd></div>
+      <div><dt>Unity tools</dt><dd>Cinemachine, Input System, UI Toolkit, Unity UI and TextMeshPro, Animator, Particle System, Tilemaps, ProBuilder, custom inspectors and gizmos, DOTween, Netcode for GameObjects</dd></div>
+      <div><dt>Art and other tools</dt><dd>Blender, Substance 3D Painter, Photoshop, After Effects, Claude, ChatGPT</dd></div>
+      <div><dt>How I use AI</dt><dd>I use chat tools like Claude and ChatGPT to work faster, mainly for coding help and for working through hard problems. Each project says where AI was used.</dd></div>
+      <div><dt>Favourite games</dt><dd>Dark Souls, Resident Evil 2 Remake, Black Myth: Wukong, A Plague Tale: Innocence and Requiem, Split Fiction, It Takes Two, Inscryption, Clair Obscur: Expedition 33, Phasmophobia, Valorant, Minecraft</dd></div>
+    </dl>
+    </section>
+    <section id="projects" aria-labelledby="projects-title">
+      <h2 id="projects-title">My projects</h2>
+      <p class="under">Two finished games and a prototype.</p>
+      <article class="project">
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Pixel Adventure clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Pixel Adventure clips"><figure><div class="clip"><video src="assets/clips/pixel-level-1.mp4" poster="assets/clips/pixel-level-1.jpg" aria-label="Pixel Adventure, Level one: a moving platform" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level one: a moving platform</figcaption></figure><figure><div class="clip"><video src="assets/clips/pixel-level-2.mp4" poster="assets/clips/pixel-level-2.jpg" aria-label="Pixel Adventure, Level two: fans and a jump boost" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level two: fans and a jump boost</figcaption></figure><figure><div class="clip"><video src="assets/clips/pixel-level-3.mp4" poster="assets/clips/pixel-level-3.jpg" aria-label="Pixel Adventure, Level three: saws and wall jumps" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level three: saws and wall jumps</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Pixel Adventure clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
         </div>
-        <div class="game-links">
-          <p class="game-description">I developed FACEit solo in two days for Global Game Jam 2026 and used AI to generate the assets. It's a turn-based combat game where each opponent is a mask shaped by an emotion. On your turn, you can attack, defend, observe, or talk. Figuring out how to respond to each mask is part of the fight.</p>
-          <a href="https://t0cks1ck.itch.io/faceit" target="_blank" rel="noopener">Play on itch.io &nearr;</a>
-        </div>
-      </article>
-      <article class="game" aria-labelledby="supermart">
-        <header class="game-header">
-          <h3 id="supermart">Indian SuperMart</h3>
-          <span class="meta">2026 &middot; 3D retail simulation</span>
-        </header>
-        <div class="gameplay-strip" tabindex="0" role="group" aria-label="Indian SuperMart gameplay">
-          <video src="assets/IndianSupermart_1.webm" aria-label="Indian SuperMart gameplay, clip 1" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/IndianSupermart_2.webm" aria-label="Indian SuperMart gameplay, clip 2" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/indiansupermart1.webm" aria-label="Indian SuperMart gameplay, clip 3" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/indiansupermart2.webm" aria-label="Indian SuperMart gameplay, clip 4" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-        </div>
-        <div class="game-links">
-          <p class="game-description">I built Indian SuperMart from scratch to recreate some of the mechanics from Supermarket Simulator on Steam. You stock shelves, set prices, and serve customers at the till. I made every asset myself, learning to model in Blender and texture in Substance 3D Painter along the way. I wanted to understand what goes into bringing a 3D object into a game so I could communicate better with the artists, designers, and developers I work with in the future.</p>
-          <a href="https://github.com/T0X1C-21/IndianSuperMart" target="_blank" rel="noopener">View source on GitHub &nearr;</a>
+        <div>
+          <h3><a href="projects/pixel-adventure.html">Pixel Adventure</a></h3>
+          <p class="fact">2D platformer. Solo, 2025.</p>
+          <p>A finished three-level platformer about tight movement. You slide down walls, ride moving platforms and time your jumps past saws, spikes and fans.</p>
+          <ul class="links"><li><a href="projects/pixel-adventure.html">How I made it</a></li><li><a href="https://t0cks1ck.itch.io/pixel-platformer">Play on itch.io</a></li></ul>
         </div>
       </article>
-      <article class="game" aria-labelledby="pixel">
-        <header class="game-header">
-          <h3 id="pixel">Pixel Adventure</h3>
-          <span class="meta">2025 &middot; 2D platformer</span>
-        </header>
-        <div class="gameplay-strip" tabindex="0" role="group" aria-label="Pixel Adventure gameplay">
-          <video src="assets/PixelAdventure-1.webm" aria-label="Pixel Adventure gameplay, clip 1" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/PixelAdventure-2.webm" aria-label="Pixel Adventure gameplay, clip 2" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/PixelAdventure-3.webm" aria-label="Pixel Adventure gameplay, clip 3" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
-          <video src="assets/PixelAdventure-4.webm" aria-label="Pixel Adventure gameplay, clip 4" autoplay muted loop playsinline disablepictureinpicture preload="metadata"></video>
+      <article class="project">
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous FACEit clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="FACEit clips"><figure><div class="clip"><video src="assets/clips/faceit-anger.mp4" poster="assets/clips/faceit-anger.jpg" aria-label="FACEit, Level one: defending to calm Anger" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level one: defending to calm Anger</figcaption></figure><figure><div class="clip"><video src="assets/clips/faceit-fear.mp4" poster="assets/clips/faceit-fear.jpg" aria-label="FACEit, Level two: observing Fear" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level two: observing Fear</figcaption></figure><figure><div class="clip"><video src="assets/clips/faceit-sadness.mp4" poster="assets/clips/faceit-sadness.jpg" aria-label="FACEit, Level three: talking to Sadness" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Level three: talking to Sadness</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next FACEit clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
         </div>
-        <div class="game-links">
-          <p class="game-description">I developed Pixel Adventure solo using assets from itch.io. It's a level-based 2D platformer where you collect fruit, slide down walls, and time your jumps to get past saws and spikes.</p>
-          <a href="https://t0cks1ck.itch.io/pixel-platformer" target="_blank" rel="noopener">Play on itch.io &nearr;</a>
+        <div>
+          <h3><a href="projects/faceit.html">FACEit</a></h3>
+          <p class="fact">Turn-based combat. Solo, Global Game Jam 2026.</p>
+          <p>A jam game where every enemy is a mask shaped by an emotion. You can attack, defend, observe or talk, and each mask has to be handled differently.</p>
+          <ul class="links"><li><a href="projects/faceit.html">How I made it</a></li><li><a href="https://t0cks1ck.itch.io/faceit">Play on itch.io</a></li></ul>
+        </div>
+      </article>
+      <article class="project">
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Indian SuperMart clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Indian SuperMart clips"><figure><div class="clip"><video src="assets/clips/supermart-stocking.mp4" poster="assets/clips/supermart-stocking.jpg" aria-label="Indian SuperMart, Stocking shelves" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Stocking shelves</figcaption></figure><figure><div class="clip"><video src="assets/clips/supermart-scanning.mp4" poster="assets/clips/supermart-scanning.jpg" aria-label="Indian SuperMart, Scanning items" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Scanning items</figcaption></figure><figure><div class="clip"><video src="assets/clips/supermart-change.mp4" poster="assets/clips/supermart-change.jpg" aria-label="Indian SuperMart, Counting change" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Counting change</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Indian SuperMart clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+        <div>
+          <h3><a href="projects/indian-supermart.html">Indian SuperMart</a></h3>
+          <p class="fact">3D retail sim prototype. Solo, 2026.</p>
+          <p>A prototype inspired by Supermarket Simulator. You stock shelves, set prices and work a checkout where you scan items and count out change. I also made the 3D assets.</p>
+          <ul class="links"><li><a href="projects/indian-supermart.html">How I made it</a></li><li><a href="https://github.com/T0X1C-21/IndianSuperMart">Source on GitHub</a></li></ul>
         </div>
       </article>
     </section>
-    </main>
-  </div>
+    <section id="showcase" aria-labelledby="showcase-title">
+      <h2 id="showcase-title">Work showcase</h2>
+      <p class="under">Single systems and pieces of work, shown up close.</p>
+      <article class="entry">
+        <h3>Drone simulation</h3>
+        <p>An unfinished combat prototype where you fly an armed drone. I am building it alone, using third-party drone and missile models.</p>
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Drone simulation clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Drone simulation clips"><figure><div class="clip"><video src="assets/clips/drone-flight.mp4" poster="assets/clips/drone-flight.jpg" aria-label="Drone simulation, Flying in third person" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Flying in third person</figcaption></figure><figure><div class="clip"><video src="assets/clips/drone-aiming.mp4" poster="assets/clips/drone-aiming.jpg" aria-label="Drone simulation, Aiming and firing a missile" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Aiming and firing a missile</figcaption></figure><figure><div class="clip"><video src="assets/clips/drone-navmesh.mp4" poster="assets/clips/drone-navmesh.jpg" aria-label="Drone simulation, The enemy following the NavMesh and jumping a gap" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>The enemy following the NavMesh and jumping a gap</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Drone simulation clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+    <dl class="rows">
+      <div><dt>Flight</dt><dd>Each physics step works out the acceleration needed to reach the target speed, limits it, and applies it as a force. Speeding up, slowing down, climbing and turning are tuned separately. The model leans into its movement without affecting the physics body.</dd></div>
+      <div><dt>Aiming and missiles</dt><dd>Holding aim switches to a second camera and fades in the crosshair. A ray from the centre of the screen finds the target point, and the missile flies there and damages everything in its blast radius.</dd></div>
+      <div><dt>Enemy navigation</dt><dd>A NavMesh agent loops through patrol points. When it reaches a link between two areas, a coroutine moves it along a jump arc.</dd></div>
+      <div><dt>Used</dt><dd>Rigidbody physics, Input System, Cinemachine, AI Navigation</dd></div>
+      <div><dt>AI use</dt><dd>I relied heavily on AI to help me fix the flight physics.</dd></div>
+      <div><dt>Source</dt><dd><a href="https://github.com/T0X1C-21/Drone-vs.-Enemy-Simulation">Drone simulation on GitHub</a></dd></div>
+    </dl>
+      </article>
+      <article class="entry">
+        <h3>Roguelike template</h3>
+        <p>The core systems of a roguelike, built as a base for a full game. They come from Rogue Doodles, an early prototype that is on hold. I wrote all the code and a teammate made the 2D art.</p>
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Roguelike template clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Roguelike template clips"><figure><div class="clip"><video src="assets/clips/rogue-wave.mp4" poster="assets/clips/rogue-wave.jpg" aria-label="Roguelike template, A busy wave: dodging a crowd of enemies" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>A busy wave: dodging a crowd of enemies</figcaption></figure><figure><div class="clip"><video src="assets/clips/rogue-upgrades.mp4" poster="assets/clips/rogue-upgrades.jpg" aria-label="Roguelike template, The upgrade menu: choosing more projectiles" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>The upgrade menu: choosing more projectiles</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Roguelike template clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+    <dl class="rows">
+      <div><dt>Wave spawner</dt><dd>Each wave has a budget and each enemy has a cost, so waves vary while the difficulty stays under control. Curves scale both over time, and an inspector button spawns any enemy for testing.</dd></div>
+      <div><dt>Weapons and upgrades</dt><dd>Six weapons and five passive upgrades. Upgrades reach every weapon through events, and a weapon picked up later still gets the passives you already own.</dd></div>
+      <div><dt>Object pooling</dt><dd>Enemies, projectiles and experience orbs are reused through one pool manager, so a busy wave is not constantly creating and destroying objects.</dd></div>
+      <div><dt>Used</dt><dd>ScriptableObjects, custom inspectors, DOTween</dd></div>
+      <div><dt>AI use</dt><dd>AI tools assisted with the coding.</dd></div>
+      <div><dt>Source</dt><dd><a href="https://github.com/T0X1C-21/RogueDoodles">Rogue Doodles on GitHub</a></dd></div>
+    </dl>
+      </article>
+      <article class="entry">
+        <h3>Unity multiplayer</h3>
+        <p>One player joining another over the internet, using Unity Lobby and Unity Relay.</p>
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Unity multiplayer clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Unity multiplayer clips"><figure><div class="clip"><video src="assets/clips/multiplayer-create.mp4" poster="assets/clips/multiplayer-create.jpg" aria-label="Unity multiplayer, Creating a lobby" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Creating a lobby</figcaption></figure><figure><div class="clip"><video src="assets/clips/multiplayer-join.mp4" poster="assets/clips/multiplayer-join.jpg" aria-label="Unity multiplayer, A second player joining" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>A second player joining</figcaption></figure><figure><div class="clip"><video src="assets/clips/multiplayer-session.mp4" poster="assets/clips/multiplayer-session.jpg" aria-label="Unity multiplayer, Both players in the same session, each seen from their own window" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Both players in the same session, each seen from their own window</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Unity multiplayer clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+    <dl class="rows">
+      <div><dt>Lobby</dt><dd>One player creates a lobby. It appears in the other player's list, with a player count and a Join button.</dd></div>
+      <div><dt>Relay</dt><dd>Traffic goes through Unity's relay servers, so players can connect without opening ports on their router.</dd></div>
+      <div><dt>In the session</dt><dd>Movement, animations and player names stay in sync between both players.</dd></div>
+      <div><dt>AI use</dt><dd>I set up the networked player, the Relay connection and the first version of the menu. AI helped me build the lobby.</dd></div>
+      <div><dt>Used</dt><dd>Netcode for GameObjects, Unity Lobby, Unity Relay</dd></div>
+    </dl>
+      </article>
+      <article class="entry">
+        <h3>User interfaces</h3>
+        <p>Menus, in-game HUDs and screens inside the game world, taken from my projects.</p>
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous User interfaces clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="User interfaces clips"><figure><div class="clip"><video src="assets/clips/ui-main-menu.mp4" poster="assets/clips/ui-main-menu.jpg" aria-label="User interfaces, Main menu in Pixel Adventure" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Main menu in Pixel Adventure</figcaption></figure><figure><div class="clip"><video src="assets/clips/faceit-intro.mp4" poster="assets/clips/faceit-intro.jpg" aria-label="User interfaces, Combat HUD in FACEit" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Combat HUD in FACEit</figcaption></figure><figure><div class="clip"><video src="assets/clips/supermart-change.mp4" poster="assets/clips/supermart-change.jpg" aria-label="User interfaces, Cash register screen in Indian SuperMart" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Cash register screen in Indian SuperMart</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next User interfaces clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+    <dl class="rows">
+      <div><dt>Pixel Adventure</dt><dd>The main menu has a volume slider and a mute button. The in-game HUD shows score and deaths, with buttons to restart or change level.</dd></div>
+      <div><dt>FACEit</dt><dd>Health bars, the rage meter, buttons and the action log animate in one after another at the start of a fight.</dd></div>
+      <div><dt>Indian SuperMart</dt><dd>The register screen sits in the 3D world and updates the total and the change as you scan items and add money.</dd></div>
+      <div><dt>Used</dt><dd>UI Toolkit, Unity UI, TextMeshPro, DOTween</dd></div>
+    </dl>
+      </article>
+      <article class="entry">
+        <h3>Clean project hierarchy</h3>
+        <p>How I keep a Unity project easy to find things in and easy to maintain.</p>
+        <div class="strip">
+          <button type="button" data-step="-1" aria-label="Previous Clean project hierarchy clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8"/></svg></button>
+          <div class="slots" tabindex="0" role="group" aria-label="Clean project hierarchy clips"><figure><div class="clip"><video src="assets/clips/hierarchy-folders.mp4" poster="assets/clips/hierarchy-folders.jpg" aria-label="Clean project hierarchy, Project folders in Rogue Doodles" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Project folders in Rogue Doodles</figcaption></figure><figure><div class="clip"><video src="assets/clips/hierarchy-scene.mp4" poster="assets/clips/hierarchy-scene.jpg" aria-label="Clean project hierarchy, Scene hierarchy in Rogue Doodles" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Scene hierarchy in Rogue Doodles</figcaption></figure><figure><div class="clip"><video src="assets/clips/hierarchy-data.mp4" poster="assets/clips/hierarchy-data.jpg" aria-label="Clean project hierarchy, Game data in ScriptableObjects" width="1280" height="720" muted loop playsinline controls preload="none"></video></div><figcaption>Game data in ScriptableObjects</figcaption></figure></div>
+          <button type="button" data-step="1" aria-label="Next Clean project hierarchy clip" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8"/></svg></button>
+        </div>
+    <dl class="rows">
+      <div><dt>Folders</dt><dd>Scripts are grouped by feature, such as enemies, weapons, managers and UI. In the drone project, third-party assets have their own folder, apart from my work.</dd></div>
+      <div><dt>Scene</dt><dd>Divider objects split the scene into setup, managers, the player and UI.</dd></div>
+      <div><dt>Game data</dt><dd>Enemy, weapon and upgrade values live in ScriptableObjects, so they can be balanced without touching code.</dd></div>
+    </dl>
+      </article>
+    </section>
+  </main>
+  <footer class="end">
+    <ul class="links">
+      <li><a href="mailto:toxicgaming2110@gmail.com">toxicgaming2110@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/deepak-reddy-6277b935a/">LinkedIn</a></li>
+      <li><a href="https://github.com/T0X1C-21">GitHub</a></li>
+      <li><a href="https://t0cks1ck.itch.io">itch.io</a></li>
+    </ul>
+  </footer>
+</div>
 </body>
 </html>
