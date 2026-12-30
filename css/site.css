@@ -161,6 +161,38 @@ figcaption { margin-top: 0.6rem; color: var(--quiet); font-size: 0.9375rem; }
 .end { padding-block: 2rem 3rem; border-top: 1px solid var(--line); }
 .end .links { margin: 0; }
 
+/* Icons, tags and short points that stand in for long text */
+.icon { flex: none; width: 1.25rem; height: 1.25rem; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.links a:has(.icon), .source a { display: inline-flex; align-items: center; gap: 0.5rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0; list-style: none; }
+.tags li { padding: 0.15rem 0.65rem; border: 1px solid var(--line); border-radius: 0.3rem; font-size: 0.875rem; }
+.home { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 2.5rem 4rem; align-items: center; }
+
+.pair, .skills { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.25rem 4rem; }
+.pair > div, .skills > div { display: flex; gap: 1rem; }
+.pair .icon, .skills .icon { width: 1.75rem; height: 1.75rem; }
+.skills { margin-block: 2.75rem; padding-block: 2.75rem; border-block: 1px solid var(--line); }
+.pair h3, .skills h3 { margin-bottom: 0.3rem; }
+.skills .tags, .pair .tags { margin-top: 0.7rem; }
+.sub { color: var(--quiet); }
+.pair .sub + p { margin-top: 0.4rem; }
+.project .tags { margin-top: 1rem; }
+.project h3 + p { margin-top: 0.6rem; }
+
+.points { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem 2.5rem; margin-top: 2rem; padding: 0; list-style: none; }
+.points li { display: flex; gap: 0.9rem; }
+.points .icon { width: 1.75rem; height: 1.75rem; }
+.points h4 { margin: 0 0 0.2rem; font-size: 1.0625rem; font-weight: 500; line-height: 1.65; }
+.points p { color: var(--quiet); font-size: 0.9375rem; }
+.foot { display: flex; flex-wrap: wrap; align-items: center; gap: 0.9rem 2rem; margin-top: 1.75rem; }
+.foot p { margin: 0; font-size: 0.9375rem; }
+.ai { display: flex; gap: 0.5rem; color: var(--quiet); }
+.ai .icon { margin-top: 0.15rem; }
+details { margin-top: 1.25rem; }
+summary { width: fit-content; padding-block: 0.25rem; cursor: pointer; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; }
+summary:hover { text-decoration-thickness: 2px; }
+.entry details .rows { margin-top: 1rem; }
+
 @media (max-width: 720px) {
   :root { --gutter: 1.25rem; }
   .top { position: static; }
@@ -175,4 +207,6 @@ figcaption { margin-top: 0.6rem; color: var(--quiet); font-size: 0.9375rem; }
   .strip svg { width: 1.5rem; }
   .project,   .rows > div { grid-template-columns: minmax(0, 1fr); }
   .rows dd + dd { grid-column: 1; }
+  .home, .pair, .skills, .points { grid-template-columns: minmax(0, 1fr); }
+  .points { gap: 1.1rem; }
 }
